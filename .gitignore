@@ -1,0 +1,10 @@
+target/
+.venv/
+data/
+logs/
+*.class
+*.log
+.idea/
+*.iml
+.vscode/
+.DS_Store
